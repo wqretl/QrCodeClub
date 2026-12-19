@@ -1,4 +1,4 @@
-package entity;
+package org.example.qrcodeclub.entity;
 
 import jakarta.persistence.*;
 import lombok.Getter;
