@@ -22,7 +22,7 @@ public class QrCode {
     private UUID uuid;
 
     @Column(name = "created_at",nullable = false,updatable = false)
-    private Instant cratedAt;
+    private Instant createdAt;
 
     @Column(name = "updated_at",nullable = false)
     private Instant updatedAt;
@@ -38,7 +38,7 @@ public class QrCode {
     @PrePersist
     public void prePersist() {
         Instant now = Instant.now();
-        this.cratedAt = now;
+        this.createdAt = now;
         this.updatedAt = now;
 
         if  (this.uuid == null) {

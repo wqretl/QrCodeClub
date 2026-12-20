@@ -8,6 +8,8 @@ import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
 import org.mapstruct.MappingTarget;
 
+import java.util.List;
+
 @Mapper (componentModel = "spring")
 public interface MemberMapper {
 
@@ -23,4 +25,7 @@ public interface MemberMapper {
     @Mapping(target = "qrCodes", ignore = true)
     void updateMember ( MemberUpdateRequest memberUpdateRequest ,
                         @MappingTarget Member member) ;
+
+
+    List<MemberResponse> ToMemberResponsesList(List<Member> members ) ;
 }
