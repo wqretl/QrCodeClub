@@ -1,4 +1,4 @@
-package org.example.qrcodeclub.dto.QrCode;
+package org.example.qrcodeclub.dto.qrCode;
 
 import java.time.Instant;
 import java.util.UUID;

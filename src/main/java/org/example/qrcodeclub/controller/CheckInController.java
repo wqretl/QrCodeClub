@@ -2,8 +2,8 @@ package org.example.qrcodeclub.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.example.qrcodeclub.dto.CheckIn.CheckInRequest;
-import org.example.qrcodeclub.dto.CheckIn.CheckInResponse;
+import org.example.qrcodeclub.dto.checkIn.CheckInRequest;
+import org.example.qrcodeclub.dto.checkIn.CheckInResponse;
 import org.example.qrcodeclub.service.CheckInService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

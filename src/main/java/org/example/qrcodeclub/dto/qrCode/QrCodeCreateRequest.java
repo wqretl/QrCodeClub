@@ -1,4 +1,4 @@
-package org.example.qrcodeclub.dto.QrCode;
+package org.example.qrcodeclub.dto.qrCode;
 
 import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotNull;

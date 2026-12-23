@@ -2,9 +2,9 @@ package org.example.qrcodeclub.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.example.qrcodeclub.dto.Member.MemberCreateRequest;
-import org.example.qrcodeclub.dto.Member.MemberResponse;
-import org.example.qrcodeclub.dto.Member.MemberUpdateRequest;
+import org.example.qrcodeclub.dto.member.MemberCreateRequest;
+import org.example.qrcodeclub.dto.member.MemberResponse;
+import org.example.qrcodeclub.dto.member.MemberUpdateRequest;
 import org.example.qrcodeclub.service.MemberService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;

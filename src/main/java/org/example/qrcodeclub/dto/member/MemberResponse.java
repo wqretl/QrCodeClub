@@ -1,4 +1,4 @@
-package org.example.qrcodeclub.dto.Member;
+package org.example.qrcodeclub.dto.member;
 
 import java.time.Instant;
 

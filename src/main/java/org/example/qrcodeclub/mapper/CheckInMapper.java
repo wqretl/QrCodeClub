@@ -1,7 +1,7 @@
 package org.example.qrcodeclub.mapper;
 
 
-import org.example.qrcodeclub.dto.CheckIn.CheckInResponse;
+import org.example.qrcodeclub.dto.checkIn.CheckInResponse;
 import org.example.qrcodeclub.entity.Member;
 import org.mapstruct.Mapper;
 

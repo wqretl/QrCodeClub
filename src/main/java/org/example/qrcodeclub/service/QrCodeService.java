@@ -2,9 +2,9 @@ package org.example.qrcodeclub.service;
 
 
 import lombok.RequiredArgsConstructor;
-import org.example.qrcodeclub.dto.QrCode.QrCodeCreateRequest;
-import org.example.qrcodeclub.dto.QrCode.QrCodeResponse;
-import org.example.qrcodeclub.dto.QrCode.QrCodeUpdateRequest;
+import org.example.qrcodeclub.dto.qrCode.QrCodeCreateRequest;
+import org.example.qrcodeclub.dto.qrCode.QrCodeResponse;
+import org.example.qrcodeclub.dto.qrCode.QrCodeUpdateRequest;
 import org.example.qrcodeclub.entity.Member;
 import org.example.qrcodeclub.entity.QrCode;
 import org.example.qrcodeclub.exception.NotFoundException;
@@ -14,7 +14,6 @@ import org.example.qrcodeclub.repository.QrCodeRepository;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.UUID;
 
@@ -68,12 +67,12 @@ public class QrCodeService {
 
 
     @Transactional
-    public QrCodeResponse updateQrCode(Long id) {
+    public QrCodeResponse updateQrCode(Long id,  QrCodeUpdateRequest qrCodeUpdateRequest) {
 
         QrCode updatableQr = qrCodeRepository
                 .findById(id)
                 .orElseThrow(()-> new NotFoundException("qrCode not found"));
-        updatableQr.setUuid(UUID.randomUUID());
+        updatableQr.setUuid(qrCodeUpdateRequest.uuid());
 
         return qrCodeMapper.toQrCodeResponse(updatableQr);
     }

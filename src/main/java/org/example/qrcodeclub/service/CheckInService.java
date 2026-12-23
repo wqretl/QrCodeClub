@@ -1,8 +1,8 @@
 package org.example.qrcodeclub.service;
 
 import lombok.RequiredArgsConstructor;
-import org.example.qrcodeclub.dto.CheckIn.CheckInRequest;
-import org.example.qrcodeclub.dto.CheckIn.CheckInResponse;
+import org.example.qrcodeclub.dto.checkIn.CheckInRequest;
+import org.example.qrcodeclub.dto.checkIn.CheckInResponse;
 import org.example.qrcodeclub.entity.QrCode;
 import org.example.qrcodeclub.exception.NotFoundException;
 import org.example.qrcodeclub.mapper.CheckInMapper;

@@ -1,6 +1,6 @@
 package org.example.qrcodeclub.mapper;
 
-import org.example.qrcodeclub.dto.QrCode.QrCodeResponse;
+import org.example.qrcodeclub.dto.qrCode.QrCodeResponse;
 import org.example.qrcodeclub.entity.QrCode;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;

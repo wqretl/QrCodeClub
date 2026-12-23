@@ -2,8 +2,9 @@ package org.example.qrcodeclub.controller;
 
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
-import org.example.qrcodeclub.dto.QrCode.QrCodeCreateRequest;
-import org.example.qrcodeclub.dto.QrCode.QrCodeResponse;
+import org.example.qrcodeclub.dto.qrCode.QrCodeCreateRequest;
+import org.example.qrcodeclub.dto.qrCode.QrCodeResponse;
+import org.example.qrcodeclub.dto.qrCode.QrCodeUpdateRequest;
 import org.example.qrcodeclub.service.QrCodeService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
@@ -51,17 +52,18 @@ public class QrCodeController {
 
     @PutMapping("/{id}")
     public ResponseEntity<QrCodeResponse> updateQrCode(
-            @PathVariable Long id) {
+            @PathVariable Long id,
+            @Valid @RequestBody QrCodeUpdateRequest request) {
 
         return ResponseEntity.status(HttpStatus.OK)
-                .body(qrCodeService.updateQrCode(id));
+                .body(qrCodeService.updateQrCode(id,request));
     }
 
     @DeleteMapping("/{id}")
     public ResponseEntity<Void> deleteQrCode(
             @PathVariable Long id) {
 
-        qrCodeService.deleteQrCode(id);
+        qrCodeService.deleteQrCodeById(id);
 
         return ResponseEntity.status(HttpStatus.NO_CONTENT)
                 .build();

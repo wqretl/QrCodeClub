@@ -1,4 +1,4 @@
-package org.example.qrcodeclub.dto.CheckIn;
+package org.example.qrcodeclub.dto.checkIn;
 
 public record CheckInResponse
         (

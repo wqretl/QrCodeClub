@@ -1,8 +1,8 @@
 package org.example.qrcodeclub.mapper;
 
-import org.example.qrcodeclub.dto.Member.MemberCreateRequest;
-import org.example.qrcodeclub.dto.Member.MemberResponse;
-import org.example.qrcodeclub.dto.Member.MemberUpdateRequest;
+import org.example.qrcodeclub.dto.member.MemberCreateRequest;
+import org.example.qrcodeclub.dto.member.MemberResponse;
+import org.example.qrcodeclub.dto.member.MemberUpdateRequest;
 import org.example.qrcodeclub.entity.Member;
 import org.mapstruct.Mapper;
 import org.mapstruct.Mapping;
